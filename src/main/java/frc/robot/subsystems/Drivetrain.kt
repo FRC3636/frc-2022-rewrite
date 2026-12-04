@@ -24,8 +24,8 @@ object Drivetrain: Subsystem {
 //    private val navX: AHRS = AHRS(AHRS.NavXComType.kMXP_SPI)
 
     init {
-        leftMotor2.setControl(Follower(Constants.Drivetrain.MOTOR_LEFT_1, false)) // TODO: false?
-        rightMotor2.setControl(Follower(Constants.Drivetrain.MOTOR_RIGHT_1, false))
+        leftMotor2.setControl(Follower(Constants.Drivetrain.MOTOR_LEFT_1, com.ctre.phoenix6.signals.MotorAlignmentValue.Aligned)) // TODO: false?
+        rightMotor2.setControl(Follower(Constants.Drivetrain.MOTOR_RIGHT_1, com.ctre.phoenix6.signals.MotorAlignmentValue.Aligned))
 
         val leftConfig = TalonFXConfiguration().apply{
             MotorOutput.apply{

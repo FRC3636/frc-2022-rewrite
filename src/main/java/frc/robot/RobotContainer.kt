@@ -66,9 +66,9 @@ object RobotContainer
             Shooter.spinUp(0.5),
         )
 
-        controller.b().whileTrue(
-            Drivetrain.alignToTarget()
-        )
+//        controller.b().whileTrue(
+//            Drivetrain.alignToTarget()
+//        )
     }
 
     fun getAutonomousCommand(): Command?
